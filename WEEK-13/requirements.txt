@@ -1,5 +1,0 @@
-scikit-learn
-rank-bm25
-sentence-transformers
-numpy
-pandas
