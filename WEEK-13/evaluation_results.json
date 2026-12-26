@@ -1,0 +1,182 @@
+[
+  {
+    "method": "TF-IDF",
+    "query_id": "Q1",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 31.13,
+    "top_results": [
+      "DOC001",
+      "DOC005",
+      "DOC004"
+    ]
+  },
+  {
+    "method": "TF-IDF",
+    "query_id": "Q2",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 3.1,
+    "top_results": [
+      "DOC002",
+      "DOC003",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "TF-IDF",
+    "query_id": "Q3",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 2.67,
+    "top_results": [
+      "DOC003",
+      "DOC002",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "TF-IDF",
+    "query_id": "Q4",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 2.53,
+    "top_results": [
+      "DOC004",
+      "DOC002",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "TF-IDF",
+    "query_id": "Q5",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 7.24,
+    "top_results": [
+      "DOC005",
+      "DOC004",
+      "DOC003"
+    ]
+  },
+  {
+    "method": "BM25",
+    "query_id": "Q1",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 1.13,
+    "top_results": [
+      "DOC001",
+      "DOC004",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "BM25",
+    "query_id": "Q2",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 0.36,
+    "top_results": [
+      "DOC002",
+      "DOC003",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "BM25",
+    "query_id": "Q3",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 1.07,
+    "top_results": [
+      "DOC003",
+      "DOC002",
+      "DOC001"
+    ]
+  },
+  {
+    "method": "BM25",
+    "query_id": "Q4",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 0.5,
+    "latency_ms": 0.44,
+    "top_results": [
+      "DOC002",
+      "DOC004",
+      "DOC001"
+    ]
+  },
+  {
+    "method": "BM25",
+    "query_id": "Q5",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 0.59,
+    "top_results": [
+      "DOC005",
+      "DOC001",
+      "DOC002"
+    ]
+  },
+  {
+    "method": "Sentence Transformers",
+    "query_id": "Q1",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 52548.54,
+    "top_results": [
+      "DOC001",
+      "DOC002",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "Sentence Transformers",
+    "query_id": "Q2",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 73.09,
+    "top_results": [
+      "DOC002",
+      "DOC003",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "Sentence Transformers",
+    "query_id": "Q3",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 69.14,
+    "top_results": [
+      "DOC003",
+      "DOC002",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "Sentence Transformers",
+    "query_id": "Q4",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 76.02,
+    "top_results": [
+      "DOC004",
+      "DOC002",
+      "DOC005"
+    ]
+  },
+  {
+    "method": "Sentence Transformers",
+    "query_id": "Q5",
+    "precision_at_k": 0.3333333333333333,
+    "reciprocal_rank": 1.0,
+    "latency_ms": 69.45,
+    "top_results": [
+      "DOC005",
+      "DOC002",
+      "DOC001"
+    ]
+  }
+]
