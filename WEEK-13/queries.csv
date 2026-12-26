@@ -1,0 +1,6 @@
+﻿query_id,query,type,relevant
+Q1,"Explain Java classes and objects","conceptual",DOC001
+Q2,"Difference between stack and queue","conceptual",DOC002
+Q3,"Which algorithms decide CPU time","conceptual",DOC003
+Q4,"Reduce duplicate relational data","semantic",DOC004
+Q5,"Compare reliable TCP with UDP","conceptual",DOC005

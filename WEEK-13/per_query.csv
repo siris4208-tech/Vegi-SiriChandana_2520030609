@@ -1,0 +1,16 @@
+method,query_id,type,query,top3,relevant,ms,P@1,Recall@3,MRR,nDCG@5
+TF-IDF,Q1,conceptual,Explain Java classes and objects,DOC001,DOC001,1.3642000267282128,1,1.0,1.0,1.0
+TF-IDF,Q2,conceptual,Difference between stack and queue,DOC002,DOC002,0.8451999165117741,1,1.0,1.0,1.0
+TF-IDF,Q3,conceptual,Which algorithms decide CPU time,DOC003,DOC003,0.8848999859765172,1,1.0,1.0,1.0
+TF-IDF,Q4,semantic,Reduce duplicate relational data,DOC004,DOC004,1.1769999982789159,1,1.0,1.0,1.0
+TF-IDF,Q5,conceptual,Compare reliable TCP with UDP,DOC005,DOC005,0.7559999357908964,1,1.0,1.0,1.0
+BM25,Q1,conceptual,Explain Java classes and objects,DOC001,DOC001,0.09190000128000975,1,1.0,1.0,1.0
+BM25,Q2,conceptual,Difference between stack and queue,DOC002,DOC002,0.04079996142536402,1,1.0,1.0,1.0
+BM25,Q3,conceptual,Which algorithms decide CPU time,DOC003,DOC003,0.034400029107928276,1,1.0,1.0,1.0
+BM25,Q4,semantic,Reduce duplicate relational data,DOC004,DOC004,0.038800062611699104,1,1.0,1.0,1.0
+BM25,Q5,conceptual,Compare reliable TCP with UDP,DOC005,DOC005,0.04579999949783087,1,1.0,1.0,1.0
+SentenceTransformer,Q1,conceptual,Explain Java classes and objects,DOC001 DOC003 DOC004,DOC001,92.62929996475577,1,1.0,1.0,1.0
+SentenceTransformer,Q2,conceptual,Difference between stack and queue,DOC002 DOC003 DOC005,DOC002,48.8557000644505,1,1.0,1.0,1.0
+SentenceTransformer,Q3,conceptual,Which algorithms decide CPU time,DOC003 DOC002 DOC001,DOC003,8.966200053691864,1,1.0,1.0,1.0
+SentenceTransformer,Q4,semantic,Reduce duplicate relational data,DOC004 DOC002 DOC003,DOC004,77.22079998347908,1,1.0,1.0,1.0
+SentenceTransformer,Q5,conceptual,Compare reliable TCP with UDP,DOC005 DOC002 DOC003,DOC005,39.62000005412847,1,1.0,1.0,1.0
