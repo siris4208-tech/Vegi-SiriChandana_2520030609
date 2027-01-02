@@ -1,0 +1,26 @@
+[
+  {
+    "id": "supported_mongodb",
+    "question": "What is MongoDB?",
+    "expected": "answer",
+    "reason": "The knowledge base contains a MongoDB document."
+  },
+  {
+    "id": "supported_rag",
+    "question": "What is Retrieval Augmented Generation?",
+    "expected": "answer",
+    "reason": "The knowledge base contains a RAG document."
+  },
+  {
+    "id": "unsupported_cooking",
+    "question": "How do I bake a chocolate cake?",
+    "expected": "refusal",
+    "reason": "The knowledge base does not contain cooking information."
+  },
+  {
+    "id": "unsupported_history",
+    "question": "Who was the first emperor of Rome?",
+    "expected": "refusal",
+    "reason": "The knowledge base does not contain Roman history information."
+  }
+]
