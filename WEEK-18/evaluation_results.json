@@ -1,0 +1,57 @@
+{
+  "release": "v0.3",
+  "total_cases": 4,
+  "passed": 4,
+  "failed": 0,
+  "pass_rate_percent": 100.0,
+  "results": [
+    {
+      "id": "supported_mongodb",
+      "question": "What is MongoDB?",
+      "expected": "answer",
+      "observed": "answer",
+      "passed": true,
+      "status_code": 200,
+      "retrieved_chunks": 3,
+      "citation_count": 3,
+      "latency_ms": 12130.05,
+      "answer": "MongoDB is a document-oriented NoSQL database."
+    },
+    {
+      "id": "supported_rag",
+      "question": "What is Retrieval Augmented Generation?",
+      "expected": "answer",
+      "observed": "answer",
+      "passed": true,
+      "status_code": 200,
+      "retrieved_chunks": 3,
+      "citation_count": 3,
+      "latency_ms": 6939.29,
+      "answer": "Retrieval Augmented Generation (RAG) is a technique used in retrieval augmented generation, which combines a retriever with a large language model. [1] This approach reduces hallucination and allows the model to answer from private data by fetching relevant chunks from the retriever and adding them to the prompt."
+    },
+    {
+      "id": "unsupported_cooking",
+      "question": "How do I bake a chocolate cake?",
+      "expected": "refusal",
+      "observed": "refusal",
+      "passed": true,
+      "status_code": 200,
+      "retrieved_chunks": 0,
+      "citation_count": 0,
+      "latency_ms": 202.93,
+      "answer": "I don't have enough information in the provided documents to answer that."
+    },
+    {
+      "id": "unsupported_history",
+      "question": "Who was the first emperor of Rome?",
+      "expected": "refusal",
+      "observed": "refusal",
+      "passed": true,
+      "status_code": 200,
+      "retrieved_chunks": 0,
+      "citation_count": 0,
+      "latency_ms": 50.45,
+      "answer": "I don't have enough information in the provided documents to answer that."
+    }
+  ]
+}
